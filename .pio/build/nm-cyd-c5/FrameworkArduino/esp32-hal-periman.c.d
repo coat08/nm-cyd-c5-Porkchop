@@ -1,0 +1,31 @@
+.pio/build/nm-cyd-c5/FrameworkArduino/esp32-hal-periman.c.o: \
+ /home/coat/.platformio/packages/framework-arduinoespressif32/cores/esp32/esp32-hal-periman.c \
+ src/core/logging.h \
+ /home/coat/.platformio/packages/framework-arduinoespressif32/cores/esp32/esp32-hal-log.h \
+ /home/coat/.platformio/packages/framework-arduinoespressif32-libs/esp32c5/qio_qspi/include/sdkconfig.h \
+ /home/coat/.platformio/packages/framework-arduinoespressif32-libs/esp32c5/include/esp_timer/include/esp_timer.h \
+ /home/coat/.platformio/packages/framework-arduinoespressif32-libs/esp32c5/include/newlib/platform_include/stdio.h \
+ /home/coat/.platformio/packages/framework-arduinoespressif32-libs/esp32c5/include/esp_common/include/esp_err.h \
+ /home/coat/.platformio/packages/framework-arduinoespressif32-libs/esp32c5/include/esp_common/include/esp_compiler.h \
+ /home/coat/.platformio/packages/framework-arduinoespressif32-libs/esp32c5/include/esp_hw_support/include/esp_etm.h \
+ /home/coat/.platformio/packages/framework-arduinoespressif32-libs/esp32c5/include/esp_rom/esp32c5/include/esp32c5/rom/ets_sys.h \
+ /home/coat/.platformio/packages/framework-arduinoespressif32-libs/esp32c5/include/log/include/esp_log.h \
+ /home/coat/.platformio/packages/framework-arduinoespressif32-libs/esp32c5/include/esp_rom/include/esp_rom_sys.h \
+ /home/coat/.platformio/packages/framework-arduinoespressif32-libs/esp32c5/include/soc/esp32c5/include/soc/reset_reasons.h \
+ /home/coat/.platformio/packages/framework-arduinoespressif32-libs/esp32c5/include/soc/esp32c5/include/soc/soc_caps.h \
+ /home/coat/.platformio/packages/framework-arduinoespressif32-libs/esp32c5/include/log/include/esp_log_config.h \
+ /home/coat/.platformio/packages/framework-arduinoespressif32-libs/esp32c5/include/log/include/esp_log_level.h \
+ /home/coat/.platformio/packages/framework-arduinoespressif32-libs/esp32c5/include/esp_common/include/esp_assert.h \
+ /home/coat/.platformio/packages/framework-arduinoespressif32-libs/esp32c5/include/log/include/esp_log_color.h \
+ /home/coat/.platformio/packages/framework-arduinoespressif32-libs/esp32c5/include/log/include/esp_log_buffer.h \
+ /home/coat/.platformio/packages/framework-arduinoespressif32-libs/esp32c5/include/log/include/esp_log_timestamp.h \
+ /home/coat/.platformio/packages/framework-arduinoespressif32-libs/esp32c5/include/log/include/esp_log_write.h \
+ /home/coat/.platformio/packages/framework-arduinoespressif32-libs/esp32c5/include/log/include/esp_log_format.h \
+ /home/coat/.platformio/packages/framework-arduinoespressif32-libs/esp32c5/include/log/include/esp_log_args.h \
+ /home/coat/.platformio/packages/framework-arduinoespressif32-libs/esp32c5/include/esp_common/include/esp_macros.h \
+ /home/coat/.platformio/packages/framework-arduinoespressif32-libs/esp32c5/include/esp_common/include/esp_assert.h \
+ /home/coat/.platformio/packages/framework-arduinoespressif32-libs/esp32c5/include/log/include/esp_log_attr.h \
+ /home/coat/.platformio/packages/framework-arduinoespressif32-libs/esp32c5/include/esp_common/include/esp_attr.h \
+ /home/coat/.platformio/packages/framework-arduinoespressif32-libs/esp32c5/include/log/include/esp_private/log_attr.h \
+ /home/coat/.platformio/packages/framework-arduinoespressif32/cores/esp32/esp32-hal-periman.h \
+ /home/coat/.platformio/packages/framework-arduinoespressif32-libs/esp32c5/include/esp_common/include/esp_bit_defs.h

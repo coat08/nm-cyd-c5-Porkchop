@@ -1,0 +1,4 @@
+bodmer/TFT_eSPI@^2.5.43
+h2zero/NimBLE-Arduino@^2.3.7
+bblanchon/ArduinoJson@^7.4.2
+mikalhart/TinyGPSPlus@^1.0.3
