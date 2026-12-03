@@ -1,6 +1,7 @@
 name: Build
 
 on:
+ workflow_dispatch:
   push:
     branches: [ main, develop, personality_disorder_innit ]
   pull_request:
@@ -26,7 +27,7 @@ jobs:
 
       - name: Build firmware
         run: |
-          pio run -e m5cardputer
+          pio run -e nm-cyd-c5
 
       - name: Upload firmware artifact
         uses: actions/upload-artifact@v4
